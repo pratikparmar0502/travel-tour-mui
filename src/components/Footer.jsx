@@ -202,7 +202,7 @@ const Footer = () => {
                 <img
                   src={image27}
                   style={{ paddingTop: "10px", width: "100%" }}
-                  alt="Credit Card Image"
+                  alt="Credit Card"
                 />
               </Box>
             </Grid>

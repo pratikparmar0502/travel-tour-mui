@@ -75,7 +75,7 @@ const Main = () => {
               filter: "brightness(0.6)",
               objectFit: "cover",
             }}
-            alt="Tour Image"
+            alt="Tour pic"
           />
           <Container>
             <Box
