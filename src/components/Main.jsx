@@ -1,4 +1,4 @@
-import { Box, Button, Container, Autocomplete, TextField } from "@mui/material";
+import { Box, Button, Container } from "@mui/material";
 import Image1 from "../Images/Img-1.jpg";
 import Layout from "./Layout";
 import { Grid } from "@mui/material";
@@ -42,11 +42,11 @@ import image26 from "../Images/Img-26.jpeg";
 import AccessTimeIcon from "@mui/icons-material/AccessTime";
 
 const Main = () => {
-  const top100Films = [
-    { label: "America", year: 1994 },
-    { label: "London", year: 1972 },
-    { label: "Russia", year: 1974 },
-  ];
+  // const top100Films = [
+  //   { label: "America", year: 1994 },
+  //   { label: "London", year: 1972 },
+  //   { label: "Russia", year: 1974 },
+  // ];
   return (
     <>
       <Layout>
@@ -75,7 +75,7 @@ const Main = () => {
               filter: "brightness(0.6)",
               objectFit: "cover",
             }}
-            alt="Tour pic"
+            alt="Tour"
           />
           <Container>
             <Box
